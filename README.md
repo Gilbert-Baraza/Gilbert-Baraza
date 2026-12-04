@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Gilbert Baraza
-🎓 Computer Science Student | 💻 Software Developer | 🚀 Problem Solver  
+🎓 Computer Science Student | 💻 Software Developer
 
 I build real-world web applications using JavaScript, Node.js,django and MongoDB.  
 Passionate about creating solutions that solve everyday problems.
